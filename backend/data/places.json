@@ -1,0 +1,284 @@
+[
+  {
+    "placeId": "P001", "cityId": "C001", "name": "Baga Beach",
+    "category": "beach", "entryCost": 0, "visitDurationHrs": 2.5,
+    "rating": 4.5, "bestTimeOfDay": "morning",
+    "latitude": 15.5524, "longitude": 73.7528
+  },
+  {
+    "placeId": "P002", "cityId": "C001", "name": "Calangute Beach",
+    "category": "beach", "entryCost": 0, "visitDurationHrs": 2.0,
+    "rating": 4.3, "bestTimeOfDay": "morning",
+    "latitude": 15.5440, "longitude": 73.7553
+  },
+  {
+    "placeId": "P003", "cityId": "C001", "name": "Dudhsagar Falls",
+    "category": "adventure", "entryCost": 400, "visitDurationHrs": 3.0,
+    "rating": 4.7, "bestTimeOfDay": "morning",
+    "latitude": 15.3144, "longitude": 74.3144
+  },
+  {
+    "placeId": "P004", "cityId": "C001", "name": "Anjuna Beach",
+    "category": "beach", "entryCost": 0, "visitDurationHrs": 2.0,
+    "rating": 4.2, "bestTimeOfDay": "morning",
+    "latitude": 15.5738, "longitude": 73.7408
+  },
+  {
+    "placeId": "P005", "cityId": "C001", "name": "Basilica of Bom Jesus",
+    "category": "historical", "entryCost": 0, "visitDurationHrs": 1.5,
+    "rating": 4.6, "bestTimeOfDay": "morning",
+    "latitude": 15.5009, "longitude": 73.9116
+  },
+  {
+    "placeId": "P006", "cityId": "C001", "name": "Scuba Diving Grand Island",
+    "category": "adventure", "entryCost": 2500, "visitDurationHrs": 4.0,
+    "rating": 4.8, "bestTimeOfDay": "morning",
+    "latitude": 15.4500, "longitude": 73.7000
+  },
+  {
+    "placeId": "P007", "cityId": "C001", "name": "Vagator Beach",
+    "category": "beach", "entryCost": 0, "visitDurationHrs": 1.5,
+    "rating": 4.1, "bestTimeOfDay": "evening",
+    "latitude": 15.5985, "longitude": 73.7448
+  },
+  {
+    "placeId": "P008", "cityId": "C001", "name": "Old Goa Churches",
+    "category": "historical", "entryCost": 0, "visitDurationHrs": 2.0,
+    "rating": 4.4, "bestTimeOfDay": "morning",
+    "latitude": 15.5050, "longitude": 73.9115
+  },
+  {
+    "placeId": "P009", "cityId": "C002", "name": "Amber Fort",
+    "category": "historical", "entryCost": 200, "visitDurationHrs": 3.0,
+    "rating": 4.7, "bestTimeOfDay": "morning",
+    "latitude": 26.9855, "longitude": 75.8513
+  },
+  {
+    "placeId": "P010", "cityId": "C002", "name": "Hawa Mahal",
+    "category": "historical", "entryCost": 50, "visitDurationHrs": 1.5,
+    "rating": 4.5, "bestTimeOfDay": "morning",
+    "latitude": 26.9239, "longitude": 75.8267
+  },
+  {
+    "placeId": "P011", "cityId": "C002", "name": "City Palace Jaipur",
+    "category": "historical", "entryCost": 300, "visitDurationHrs": 2.5,
+    "rating": 4.6, "bestTimeOfDay": "morning",
+    "latitude": 26.9258, "longitude": 75.8237
+  },
+  {
+    "placeId": "P012", "cityId": "C002", "name": "Birla Mandir",
+    "category": "devotional", "entryCost": 0, "visitDurationHrs": 1.0,
+    "rating": 4.4, "bestTimeOfDay": "evening",
+    "latitude": 26.8997, "longitude": 75.8109
+  },
+  {
+    "placeId": "P013", "cityId": "C002", "name": "Jantar Mantar",
+    "category": "historical", "entryCost": 50, "visitDurationHrs": 1.5,
+    "rating": 4.3, "bestTimeOfDay": "morning",
+    "latitude": 26.9246, "longitude": 75.8242
+  },
+  {
+    "placeId": "P014", "cityId": "C002", "name": "Nahargarh Fort",
+    "category": "historical", "entryCost": 50, "visitDurationHrs": 2.0,
+    "rating": 4.5, "bestTimeOfDay": "afternoon",
+    "latitude": 26.9430, "longitude": 75.8084
+  },
+  {
+    "placeId": "P015", "cityId": "C002", "name": "Govind Dev Ji Temple",
+    "category": "devotional", "entryCost": 0, "visitDurationHrs": 1.0,
+    "rating": 4.5, "bestTimeOfDay": "morning",
+    "latitude": 26.9268, "longitude": 75.8269
+  },
+  {
+    "placeId": "P016", "cityId": "C003", "name": "Lake Pichola",
+    "category": "nature", "entryCost": 400, "visitDurationHrs": 2.0,
+    "rating": 4.7, "bestTimeOfDay": "evening",
+    "latitude": 24.5740, "longitude": 73.6831
+  },
+  {
+    "placeId": "P017", "cityId": "C003", "name": "City Palace Udaipur",
+    "category": "historical", "entryCost": 300, "visitDurationHrs": 2.5,
+    "rating": 4.6, "bestTimeOfDay": "morning",
+    "latitude": 24.5763, "longitude": 73.6837
+  },
+  {
+    "placeId": "P018", "cityId": "C003", "name": "Sajjangarh Monsoon Palace",
+    "category": "historical", "entryCost": 100, "visitDurationHrs": 1.5,
+    "rating": 4.4, "bestTimeOfDay": "evening",
+    "latitude": 24.5786, "longitude": 73.6474
+  },
+  {
+    "placeId": "P019", "cityId": "C003", "name": "Jagdish Temple",
+    "category": "devotional", "entryCost": 0, "visitDurationHrs": 1.0,
+    "rating": 4.5, "bestTimeOfDay": "morning",
+    "latitude": 24.5795, "longitude": 73.6836
+  },
+  {
+    "placeId": "P020", "cityId": "C003", "name": "Fateh Sagar Lake",
+    "category": "nature", "entryCost": 200, "visitDurationHrs": 1.5,
+    "rating": 4.3, "bestTimeOfDay": "morning",
+    "latitude": 24.5977, "longitude": 73.6758
+  },
+  {
+    "placeId": "P021", "cityId": "C004", "name": "Gateway of India",
+    "category": "historical", "entryCost": 0, "visitDurationHrs": 1.5,
+    "rating": 4.5, "bestTimeOfDay": "morning",
+    "latitude": 18.9220, "longitude": 72.8347
+  },
+  {
+    "placeId": "P022", "cityId": "C004", "name": "Marine Drive",
+    "category": "beach", "entryCost": 0, "visitDurationHrs": 1.5,
+    "rating": 4.5, "bestTimeOfDay": "evening",
+    "latitude": 18.9438, "longitude": 72.8236
+  },
+  {
+    "placeId": "P023", "cityId": "C004", "name": "Elephanta Caves",
+    "category": "historical", "entryCost": 600, "visitDurationHrs": 3.0,
+    "rating": 4.4, "bestTimeOfDay": "morning",
+    "latitude": 18.9633, "longitude": 72.9315
+  },
+  {
+    "placeId": "P024", "cityId": "C004", "name": "Juhu Beach",
+    "category": "beach", "entryCost": 0, "visitDurationHrs": 2.0,
+    "rating": 4.0, "bestTimeOfDay": "evening",
+    "latitude": 19.0883, "longitude": 72.8262
+  },
+  {
+    "placeId": "P025", "cityId": "C004", "name": "Siddhivinayak Temple",
+    "category": "devotional", "entryCost": 0, "visitDurationHrs": 1.0,
+    "rating": 4.6, "bestTimeOfDay": "morning",
+    "latitude": 19.0167, "longitude": 72.8302
+  },
+  {
+    "placeId": "P026", "cityId": "C005", "name": "Mehrangarh Fort",
+    "category": "historical", "entryCost": 200, "visitDurationHrs": 3.0,
+    "rating": 4.8, "bestTimeOfDay": "morning",
+    "latitude": 26.2980, "longitude": 73.0188
+  },
+  {
+    "placeId": "P027", "cityId": "C005", "name": "Umaid Bhawan Palace",
+    "category": "historical", "entryCost": 100, "visitDurationHrs": 1.5,
+    "rating": 4.5, "bestTimeOfDay": "morning",
+    "latitude": 26.2614, "longitude": 73.0551
+  },
+  {
+    "placeId": "P028", "cityId": "C005", "name": "Mandore Garden",
+    "category": "historical", "entryCost": 0, "visitDurationHrs": 1.5,
+    "rating": 4.2, "bestTimeOfDay": "morning",
+    "latitude": 26.3416, "longitude": 73.0285
+  },
+  {
+    "placeId": "P029", "cityId": "C006", "name": "Promenade Beach",
+    "category": "beach", "entryCost": 0, "visitDurationHrs": 2.0,
+    "rating": 4.6, "bestTimeOfDay": "morning",
+    "latitude": 11.9342, "longitude": 79.8360
+  },
+  {
+    "placeId": "P030", "cityId": "C006", "name": "Paradise Beach",
+    "category": "beach", "entryCost": 200, "visitDurationHrs": 2.5,
+    "rating": 4.4, "bestTimeOfDay": "morning",
+    "latitude": 11.8700, "longitude": 79.8290
+  },
+  {
+    "placeId": "P031", "cityId": "C006", "name": "Sri Aurobindo Ashram",
+    "category": "devotional", "entryCost": 0, "visitDurationHrs": 1.0,
+    "rating": 4.6, "bestTimeOfDay": "morning",
+    "latitude": 11.9352, "longitude": 79.8308
+  },
+  {
+    "placeId": "P032", "cityId": "C006", "name": "Auroville",
+    "category": "historical", "entryCost": 0, "visitDurationHrs": 2.0,
+    "rating": 4.5, "bestTimeOfDay": "morning",
+    "latitude": 12.0059, "longitude": 79.8107
+  },
+  {
+    "placeId": "P033", "cityId": "C006", "name": "Basilica of Sacred Heart",
+    "category": "historical", "entryCost": 0, "visitDurationHrs": 1.0,
+    "rating": 4.4, "bestTimeOfDay": "morning",
+    "latitude": 11.9345, "longitude": 79.8302
+  },
+  {
+    "placeId": "P034", "cityId": "C007", "name": "Shore Temple",
+    "category": "historical", "entryCost": 40, "visitDurationHrs": 1.5,
+    "rating": 4.5, "bestTimeOfDay": "morning",
+    "latitude": 12.6167, "longitude": 80.1994
+  },
+  {
+    "placeId": "P035", "cityId": "C007", "name": "Mahabalipuram Beach",
+    "category": "beach", "entryCost": 0, "visitDurationHrs": 2.0,
+    "rating": 4.3, "bestTimeOfDay": "morning",
+    "latitude": 12.6219, "longitude": 80.1998
+  },
+  {
+    "placeId": "P036", "cityId": "C007", "name": "Five Rathas",
+    "category": "historical", "entryCost": 40, "visitDurationHrs": 1.5,
+    "rating": 4.4, "bestTimeOfDay": "morning",
+    "latitude": 12.6166, "longitude": 80.1924
+  },
+  {
+    "placeId": "P037", "cityId": "C008", "name": "Meenakshi Amman Temple",
+    "category": "devotional", "entryCost": 50, "visitDurationHrs": 2.0,
+    "rating": 4.8, "bestTimeOfDay": "morning",
+    "latitude": 9.9195, "longitude": 78.1193
+  },
+  {
+    "placeId": "P038", "cityId": "C008", "name": "Thirumalai Nayakkar Palace",
+    "category": "historical", "entryCost": 50, "visitDurationHrs": 1.5,
+    "rating": 4.4, "bestTimeOfDay": "morning",
+    "latitude": 9.9168, "longitude": 78.1246
+  },
+  {
+    "placeId": "P039", "cityId": "C008", "name": "Alagar Kovil",
+    "category": "devotional", "entryCost": 0, "visitDurationHrs": 1.5,
+    "rating": 4.5, "bestTimeOfDay": "morning",
+    "latitude": 10.0285, "longitude": 78.0690
+  },
+  {
+    "placeId": "P040", "cityId": "C009", "name": "Eravikulam National Park",
+    "category": "nature", "entryCost": 125, "visitDurationHrs": 3.0,
+    "rating": 4.7, "bestTimeOfDay": "morning",
+    "latitude": 10.1671, "longitude": 77.0613
+  },
+  {
+    "placeId": "P041", "cityId": "C009", "name": "Tea Gardens Munnar",
+    "category": "nature", "entryCost": 0, "visitDurationHrs": 2.0,
+    "rating": 4.6, "bestTimeOfDay": "morning",
+    "latitude": 10.0748, "longitude": 77.0636
+  },
+  {
+    "placeId": "P042", "cityId": "C009", "name": "Mattupetty Dam",
+    "category": "nature", "entryCost": 50, "visitDurationHrs": 1.5,
+    "rating": 4.4, "bestTimeOfDay": "morning",
+    "latitude": 10.1399, "longitude": 77.1134
+  },
+  {
+    "placeId": "P043", "cityId": "C009", "name": "Anamudi Peak Trekking",
+    "category": "adventure", "entryCost": 200, "visitDurationHrs": 5.0,
+    "rating": 4.8, "bestTimeOfDay": "morning",
+    "latitude": 10.1700, "longitude": 77.0600
+  },
+  {
+    "placeId": "P044", "cityId": "C010", "name": "Varkala Cliff Beach",
+    "category": "beach", "entryCost": 0, "visitDurationHrs": 2.5,
+    "rating": 4.7, "bestTimeOfDay": "morning",
+    "latitude": 8.7319, "longitude": 76.7097
+  },
+  {
+    "placeId": "P045", "cityId": "C010", "name": "Janardhana Swami Temple",
+    "category": "devotional", "entryCost": 0, "visitDurationHrs": 1.0,
+    "rating": 4.6, "bestTimeOfDay": "morning",
+    "latitude": 8.7336, "longitude": 76.7165
+  },
+  {
+    "placeId": "P046", "cityId": "C010", "name": "Black Beach Varkala",
+    "category": "beach", "entryCost": 0, "visitDurationHrs": 1.5,
+    "rating": 4.3, "bestTimeOfDay": "evening",
+    "latitude": 8.7298, "longitude": 76.7030
+  },
+  {
+    "placeId": "P047", "cityId": "C010", "name": "Sivagiri Mutt",
+    "category": "devotional", "entryCost": 0, "visitDurationHrs": 1.0,
+    "rating": 4.4, "bestTimeOfDay": "morning",
+    "latitude": 8.7419, "longitude": 76.7153
+  }
+]

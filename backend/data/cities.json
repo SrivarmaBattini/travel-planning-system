@@ -1,0 +1,222 @@
+[
+  {
+    "cityId": "C001",
+    "name": "Goa",
+    "state": "Goa",
+    "country": "India",
+    "interestCategories": ["beach", "adventure"],
+    "hotelCostPerNight": 2000,
+    "latitude": 15.2993,
+    "longitude": 74.1240,
+    "minDays": 3,
+    "travelFrom": {
+      "C002": { "cost": 1500, "timeHrs": 9.0 },
+      "C003": { "cost": 800,  "timeHrs": 5.0 },
+      "C004": { "cost": 3500, "timeHrs": 2.0 },
+      "C005": { "cost": 1200, "timeHrs": 7.0 },
+      "C006": { "cost": 2000, "timeHrs": 12.0 },
+      "C007": { "cost": 1800, "timeHrs": 10.0 },
+      "C008": { "cost": 900,  "timeHrs": 6.0 },
+      "C009": { "cost": 2500, "timeHrs": 14.0 },
+      "C010": { "cost": 1100, "timeHrs": 7.5 }
+    }
+  },
+  {
+    "cityId": "C002",
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "interestCategories": ["historical", "devotional"],
+    "hotelCostPerNight": 1500,
+    "latitude": 26.9124,
+    "longitude": 75.7873,
+    "minDays": 2,
+    "travelFrom": {
+      "C001": { "cost": 1500, "timeHrs": 9.0 },
+      "C003": { "cost": 600,  "timeHrs": 4.0 },
+      "C004": { "cost": 1200, "timeHrs": 6.0 },
+      "C005": { "cost": 500,  "timeHrs": 3.0 },
+      "C006": { "cost": 2500, "timeHrs": 15.0 },
+      "C007": { "cost": 2200, "timeHrs": 13.0 },
+      "C008": { "cost": 1800, "timeHrs": 11.0 },
+      "C009": { "cost": 3000, "timeHrs": 18.0 },
+      "C010": { "cost": 1600, "timeHrs": 10.0 }
+    }
+  },
+  {
+    "cityId": "C003",
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "interestCategories": ["historical", "nature"],
+    "hotelCostPerNight": 1800,
+    "latitude": 24.5854,
+    "longitude": 73.7125,
+    "minDays": 2,
+    "travelFrom": {
+      "C001": { "cost": 800,  "timeHrs": 5.0 },
+      "C002": { "cost": 600,  "timeHrs": 4.0 },
+      "C004": { "cost": 1400, "timeHrs": 8.0 },
+      "C005": { "cost": 700,  "timeHrs": 5.0 },
+      "C006": { "cost": 2800, "timeHrs": 16.0 },
+      "C007": { "cost": 2400, "timeHrs": 14.0 },
+      "C008": { "cost": 2000, "timeHrs": 12.0 },
+      "C009": { "cost": 3200, "timeHrs": 20.0 },
+      "C010": { "cost": 1900, "timeHrs": 12.0 }
+    }
+  },
+  {
+    "cityId": "C004",
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "interestCategories": ["historical", "beach", "adventure"],
+    "hotelCostPerNight": 3000,
+    "latitude": 19.0760,
+    "longitude": 72.8777,
+    "minDays": 2,
+    "travelFrom": {
+      "C001": { "cost": 3500, "timeHrs": 2.0 },
+      "C002": { "cost": 1200, "timeHrs": 6.0 },
+      "C003": { "cost": 1400, "timeHrs": 8.0 },
+      "C005": { "cost": 900,  "timeHrs": 5.0 },
+      "C006": { "cost": 2000, "timeHrs": 11.0 },
+      "C007": { "cost": 1800, "timeHrs": 9.0 },
+      "C008": { "cost": 1500, "timeHrs": 8.0 },
+      "C009": { "cost": 2800, "timeHrs": 16.0 },
+      "C010": { "cost": 1200, "timeHrs": 6.5 }
+    }
+  },
+  {
+    "cityId": "C005",
+    "name": "Jodhpur",
+    "state": "Rajasthan",
+    "country": "India",
+    "interestCategories": ["historical", "devotional"],
+    "hotelCostPerNight": 1400,
+    "latitude": 26.2389,
+    "longitude": 73.0243,
+    "minDays": 1,
+    "travelFrom": {
+      "C001": { "cost": 1200, "timeHrs": 7.0 },
+      "C002": { "cost": 500,  "timeHrs": 3.0 },
+      "C003": { "cost": 700,  "timeHrs": 5.0 },
+      "C004": { "cost": 900,  "timeHrs": 5.0 },
+      "C006": { "cost": 2600, "timeHrs": 16.0 },
+      "C007": { "cost": 2300, "timeHrs": 14.0 },
+      "C008": { "cost": 1900, "timeHrs": 12.0 },
+      "C009": { "cost": 3100, "timeHrs": 19.0 },
+      "C010": { "cost": 1700, "timeHrs": 11.0 }
+    }
+  },
+  {
+    "cityId": "C006",
+    "name": "Pondicherry",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "interestCategories": ["beach", "historical", "devotional"],
+    "hotelCostPerNight": 1200,
+    "latitude": 11.9416,
+    "longitude": 79.8083,
+    "minDays": 2,
+    "travelFrom": {
+      "C001": { "cost": 2000, "timeHrs": 12.0 },
+      "C002": { "cost": 2500, "timeHrs": 15.0 },
+      "C003": { "cost": 2800, "timeHrs": 16.0 },
+      "C004": { "cost": 2000, "timeHrs": 11.0 },
+      "C005": { "cost": 2600, "timeHrs": 16.0 },
+      "C007": { "cost": 300,  "timeHrs": 2.5 },
+      "C008": { "cost": 800,  "timeHrs": 5.0 },
+      "C009": { "cost": 1500, "timeHrs": 9.0 },
+      "C010": { "cost": 900,  "timeHrs": 6.0 }
+    }
+  },
+  {
+    "cityId": "C007",
+    "name": "Mahabalipuram",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "interestCategories": ["beach", "historical"],
+    "hotelCostPerNight": 900,
+    "latitude": 12.6269,
+    "longitude": 80.1927,
+    "minDays": 1,
+    "travelFrom": {
+      "C001": { "cost": 1800, "timeHrs": 10.0 },
+      "C002": { "cost": 2200, "timeHrs": 13.0 },
+      "C003": { "cost": 2400, "timeHrs": 14.0 },
+      "C004": { "cost": 1800, "timeHrs": 9.0 },
+      "C005": { "cost": 2300, "timeHrs": 14.0 },
+      "C006": { "cost": 300,  "timeHrs": 2.5 },
+      "C008": { "cost": 600,  "timeHrs": 4.0 },
+      "C009": { "cost": 1200, "timeHrs": 8.0 },
+      "C010": { "cost": 700,  "timeHrs": 5.0 }
+    }
+  },
+  {
+    "cityId": "C008",
+    "name": "Madurai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "interestCategories": ["devotional", "historical"],
+    "hotelCostPerNight": 1000,
+    "latitude": 9.9252,
+    "longitude": 78.1198,
+    "minDays": 1,
+    "travelFrom": {
+      "C001": { "cost": 900,  "timeHrs": 6.0 },
+      "C002": { "cost": 1800, "timeHrs": 11.0 },
+      "C003": { "cost": 2000, "timeHrs": 12.0 },
+      "C004": { "cost": 1500, "timeHrs": 8.0 },
+      "C005": { "cost": 1900, "timeHrs": 12.0 },
+      "C006": { "cost": 800,  "timeHrs": 5.0 },
+      "C007": { "cost": 600,  "timeHrs": 4.0 },
+      "C009": { "cost": 900,  "timeHrs": 6.0 },
+      "C010": { "cost": 500,  "timeHrs": 3.5 }
+    }
+  },
+  {
+    "cityId": "C009",
+    "name": "Munnar",
+    "state": "Kerala",
+    "country": "India",
+    "interestCategories": ["nature", "adventure"],
+    "hotelCostPerNight": 1800,
+    "latitude": 10.0889,
+    "longitude": 77.0595,
+    "minDays": 2,
+    "travelFrom": {
+      "C001": { "cost": 2500, "timeHrs": 14.0 },
+      "C002": { "cost": 3000, "timeHrs": 18.0 },
+      "C003": { "cost": 3200, "timeHrs": 20.0 },
+      "C004": { "cost": 2800, "timeHrs": 16.0 },
+      "C005": { "cost": 3100, "timeHrs": 19.0 },
+      "C006": { "cost": 1500, "timeHrs": 9.0 },
+      "C007": { "cost": 1200, "timeHrs": 8.0 },
+      "C008": { "cost": 900,  "timeHrs": 6.0 },
+      "C010": { "cost": 700,  "timeHrs": 4.5 }
+    }
+  },
+  {
+    "cityId": "C010",
+    "name": "Varkala",
+    "state": "Kerala",
+    "country": "India",
+    "interestCategories": ["beach", "devotional"],
+    "hotelCostPerNight": 1000,
+    "latitude": 8.7379,
+    "longitude": 76.7163,
+    "minDays": 1,
+    "travelFrom": {
+      "C001": { "cost": 1100, "timeHrs": 7.5 },
+      "C002": { "cost": 1600, "timeHrs": 10.0 },
+      "C003": { "cost": 1900, "timeHrs": 12.0 },
+      "C004": { "cost": 1200, "timeHrs": 6.5 },
+      "C005": { "cost": 1700, "timeHrs": 11.0 },
+      "C006": { "cost": 900,  "timeHrs": 6.0 },
+      "C007": { "cost": 700,  "timeHrs": 5.0 },
+      "C008": { "cost": 500,  "timeHrs": 3.5 },
+      "C009": { "cost": 700,  "timeHrs": 4.5 }
+    }
+  }
+]
